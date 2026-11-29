@@ -2,11 +2,13 @@ package qzoxforge.com;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
+import qzoxforge.com.payment.PaymentService;
 
-@Component
+//@Component
 public class OrderService {
-    private final   PaymentService paymentService;
-    @Autowired
+    private final PaymentService paymentService;
+
+    //@Autowired
     public OrderService(PaymentService paymentService){
         this.paymentService = paymentService;
     }

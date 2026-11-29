@@ -11,5 +11,7 @@ public class Main {
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
         OrderService order= context.getBean(OrderService.class);
         order.OrderDone();
+        User user = context.getBean(User.class);
+        System.out.println(user.getName());
     }
 }
